@@ -86,8 +86,8 @@ A native Android app that learns from how you use things day to day and uses AI 
 ## 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaanLad&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaanLad&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MaanLad&theme=tokyonight" alt="GitHub stats">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaanLad&theme=tokyonight" alt="Top languages by commit">
 </p>
 <p align="center">
   <img height="165" src="./contributions.svg" alt="124 contributions from February 2026 to present. Longest streak in June 2026.">
