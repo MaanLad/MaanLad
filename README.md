@@ -90,11 +90,11 @@ A native Android app that learns from how you use things day to day and uses AI 
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaanLad&theme=tokyonight" alt="Top languages by commit">
 </p>
 <p align="center">
-  <img height="165" src="./contributions.svg" alt="124 contributions from February 2026 to present. Longest streak in June 2026.">
-  <a href="https://leetcode.com/u/MaanLad/"><img height="165" src="https://leetcard.jacoblin.cool/MaanLad?theme=dark&font=Inter&border=0" alt="LeetCode stats"></a>
+  🟩 <b>124 contributions</b> since Feb 2026 &nbsp;·&nbsp; 🔥 <b>Longest streak</b> in June 2026<br>
+  <sub>Includes private contributions</sub>
 </p>
 <p align="center">
-  <sub>Contribution count includes private contributions</sub>
+  <a href="https://leetcode.com/u/MaanLad/"><img height="165" src="https://leetcard.jacoblin.cool/MaanLad?theme=dark&font=Inter&border=0" alt="LeetCode stats"></a>
 </p>
 
 <p align="center">
